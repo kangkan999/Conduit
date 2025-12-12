@@ -1,0 +1,12 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="Conduit Automation Suite" parallel="false">
+  <test name="CriticalTests">
+    <classes>
+      <class name="com.conduit.tests.SignupTest"/>
+      <class name="com.conduit.tests.LoginTest"/>
+      <class name="com.conduit.tests.CreateArticleTest"/>
+      <class name="com.conduit.tests.FavoriteArticleTest"/>
+      <class name="com.conduit.tests.SettingsTest"/>
+    </classes>
+  </test>
+</suite>

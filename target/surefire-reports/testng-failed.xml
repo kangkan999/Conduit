@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Conduit Automation Suite]" guice-stage="DEVELOPMENT" verbose="0">
+  <test thread-count="5" name="CriticalTests(failed)" verbose="0">
+    <classes>
+      <class name="com.conduit.tests.SignupTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+          <include name="signupTest" invocation-numbers="0 1"/>
+        </methods>
+      </class> <!-- com.conduit.tests.SignupTest -->
+      <class name="com.conduit.tests.LoginTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+          <include name="loginValidTest"/>
+        </methods>
+      </class> <!-- com.conduit.tests.LoginTest -->
+      <class name="com.conduit.tests.CreateArticleTest">
+        <methods>
+          <include name="createArticle"/>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+          <include name="login"/>
+        </methods>
+      </class> <!-- com.conduit.tests.CreateArticleTest -->
+      <class name="com.conduit.tests.SettingsTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+          <include name="updateProfileSettings"/>
+        </methods>
+      </class> <!-- com.conduit.tests.SettingsTest -->
+      <class name="com.conduit.tests.FavoriteArticleTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+          <include name="favoriteUnfavoriteTest"/>
+        </methods>
+      </class> <!-- com.conduit.tests.FavoriteArticleTest -->
+    </classes>
+  </test> <!-- CriticalTests(failed) -->
+</suite> <!-- Failed suite [Conduit Automation Suite] -->
